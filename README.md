@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Purna Tamhankar
 
-<!--
-**purna-tamhankar/purna-tamhankar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Project manager with 13 years in manufacturing, quality and supply chain, split between the US and India. PMP and Six Sigma Black Belt certified.
 
-Here are some ideas to get you started:
+Most of my work has been launching and scaling production: LiDAR sensor manufacturing at MicroVision (formerly Luminar), automated assembly lines for Ford, Volvo and Lucid at Brose, and supply chain at Godrej & Boyce. That included new plant start-ups and supplier transfers across Orlando, Mexico and China.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Recently I've been doing freelance AI evaluation work, writing and reviewing project management scenarios used to test how AI models handle real PM problems.
+
+**What I work with**
+- Scheduling and planning: MS Project, Smartsheet, JIRA
+- Quality and risk: FMEA, APQP/PPAP, ISO 9001, IATF 16949, VDA 6.3
+- Reporting: Power BI, Tableau
+- Lean and Six Sigma problem-solving
+
+**What's here**
+Templates and tools I've built for project and quality work: risk registers, RACI setups, dashboards and similar.
+
+**Get in touch**
+[LinkedIn](https://www.linkedin.com/in/purna-tamhankar-89496b12) · purna1208@gmail.com
